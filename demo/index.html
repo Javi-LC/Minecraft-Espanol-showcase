@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Minecraft Español · Product walkthroughs</title>
+<style>
+:root{color-scheme:light dark;--paper:#eef3ef;--surface:#fbfdfb;--ink:#172a27;--muted:#435b53;--line:#c0d0c7;--green:#146449;--fill:#dcefe3;--cover:#15292b;--cover-ink:#effff5}
+@media(prefers-color-scheme:dark){:root{--paper:#101c22;--surface:#17292d;--ink:#effbf4;--muted:#bdd3c8;--line:#506c66;--green:#a4e7c2;--fill:#25453c;--cover:#172d2c;--cover-ink:#effff5}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em}a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.hull{width:min(1420px,100% - 64px);margin:0 auto}.mast{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);font-size:.875rem}
+.mast a{text-decoration:none}.brand{display:flex;align-items:center;gap:12px;font-weight:720}.brand-mark{width:25px;height:25px;background:var(--green);clip-path:polygon(50% 0,100% 28%,100% 72%,50% 100%,0 72%,0 28%,50% 0,50% 23%,19% 40%,19% 62%,50% 80%,81% 62%,81% 40%,50% 23%)}
+header{display:grid;grid-template-columns:1fr minmax(240px,28rem);align-items:end;gap:20px;padding:38px 0 34px}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(2.5rem,5vw,5.25rem);line-height:.98;letter-spacing:-.06em}header p,.intro,.metadata{color:var(--muted)}
+main{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;padding-bottom:50px}
+nav{display:grid;gap:2px;align-content:start;border-top:4px solid var(--green);padding:9px 0}
+nav a{text-decoration:none;display:block;padding:9px 11px 9px 14px;border-left:3px solid transparent;color:var(--muted);font-weight:550}
+nav a:hover,nav a[aria-current]{background:var(--fill);color:var(--ink)}nav a[aria-current]{border-color:var(--green)}
+.surface{background:var(--surface);border:1px solid var(--line);border-radius:8px;min-width:0}
+section{padding:clamp(15px,3vw,30px)}h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.04;letter-spacing:-.045em}.intro{margin-top:8px;max-width:68ch}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.controls button{font:inherit;font-weight:650;font-size:.875rem;cursor:pointer;border:1px solid var(--line);border-radius:4px;color:var(--ink);background:var(--surface);padding:7px 10px}.controls button[aria-pressed=true]{color:var(--green);background:var(--fill);border-color:var(--green)}
+figure{background:var(--cover);color:var(--cover-ink);border-radius:6px;overflow:hidden}.canvas{display:flex;justify-content:center;align-items:center;min-height:120px}.canvas img{display:block;width:100%;height:auto;max-height:680px;object-fit:contain}
+figcaption{padding:14px 16px;display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:12px;border-top:1px solid #536e65;font-size:.9rem}.original{color:#b4f5d6;font-weight:650}
+.metadata{margin-top:14px;font-size:.86rem}.metadata strong{color:var(--ink)}
+@media(max-width:850px){.hull{width:calc(100% - 32px)}main{gap:16px;grid-template-columns:minmax(0,1fr)}header{display:block;padding:25px 0}header p{margin-top:12px}nav{display:flex;flex-wrap:wrap;gap:4px;padding-top:7px}nav a{font-size:.82rem;padding:5px 8px}figcaption{grid-template-columns:1fr}}
+@media(max-width:390px){.mast{gap:6px}.mast a{font-size:.77rem}.brand{gap:6px}.brand-mark{width:18px;height:18px}}
+</style>
+</head>
+<body>
+<div class="hull">
+<div class="mast"><a class="brand" href="../README.md"><span class="brand-mark" aria-hidden="true"></span>Minecraft Español</a><a href="README.md">Gallery index</a></div>
+<header><h1>Inside the product</h1><p>Explore the application screens, message previews and rendered outputs behind eight community workflows.</p></header>
+<main>
+<nav id="systems" aria-label="Product workflows"></nav>
+<section class="surface" aria-labelledby="name">
+<h2 id="name"></h2>
+<p class="intro" id="intro"></p>
+<div class="controls" id="controls" role="group" aria-label="Evidence steps"></div>
+<figure><div class="canvas"><img id="scene" alt=""></div><figcaption><span id="caption"></span><a class="original" id="original">Open full-size image</a></figcaption></figure>
+<p class="metadata" id="metadata" role="status"></p>
+<noscript><p>See the <a href="README.md">gallery index</a> for direct image links.</p></noscript>
+</section>
+</main>
+</div>
+<script>
+const app='Actual application · Synthetic data';
+const historical="Historical product capture · Cropped";
+const component='Original message builder and preview renderer · Synthetic data';
+const tools=[
+  {id:'contests',title:'Contests',intro:'Prepare an edition, review an entry and see how results and progression appear in the staff workspace.',kind:app,steps:[
+    ['Draft and preview','contest-compose','The contest editor keeps preparation beside the participant-facing announcement.'],
+    ['Review entries','contest-review','Accepted and pending entries remain visible to the reviewer.'],
+    ['Results and XP','contest-results','The completed fixture shows placement, score and the progression recorded for the entry.'],
+    ['Published podium header','contest-podium-discord','The top of a podium post in Discord, cropped above the contestant rows.',historical,'png']]},
+  {id:'analytics',title:'Community analytics',intro:'Compare the observed voice series with the time-of-week pattern and the coverage behind it.',kind:app,steps:[
+    ['Voice series','stats-voice','An incomplete window retains its gaps while the chart shows observed presence and peaks.'],
+    ['Activity by hour','stats-heatmap','The weekly heatmap shows the difference between low activity and missing observation.'],
+    ['Observed membership','stats-observed','Historical dashboard extract showing membership at close and the later snapshot as distinct figures.',historical,'png']]},
+  {id:'allay',title:'Allay visual editor',intro:'Compose a Discord message using the Components V2 editor built on Embed Generator.',kind:app,steps:[
+    ['Components and preview','allay-editor','The real editor renders a fictional construction announcement in its preview.'],
+    ['Schedule controls','allay-schedule','Allay displays the date and destination beside the same draft. The control was opened in the isolated editor.'],
+    ['Mobile preview','allay-mobile','The original editor opens a separate preview panel at a narrow viewport.']]},
+  {id:'news',title:'News desk',intro:'A news editor can shape the story and preview the final message before choosing its publication time.',kind:app,steps:[
+    ['Write and preview','news-edit','The editor builds a news card from the headline, copy, artwork and story points.'],
+    ['Schedule in UTC','news-schedule','The isolated application confirmed a scheduled time through an intercepted response.'],
+    ['Mobile preview','news-mobile','The original mobile layout switches between editing and the message preview.'],
+    ['Published news post','news-post-discord','A historical news card as displayed in Discord, cropped to the post itself.',historical,'png']]},
+  {id:'personalisation',title:'Colours and profiles',intro:'Members can explore name colours and gradients and see their level progression in a profile card.',kind:component,steps:[
+    ['Colour selector','colors','The colour and gradient options are generated by Enderman and displayed in the project preview.'],
+    ['Level card','profile','Enderman generated this rank card from a fictional profile and original sample background.','Original image renderer · Synthetic profile']]},
+  {id:'voice',title:'Voice rooms and music',intro:'A room has its own management panel, while the player and queue show the playback state.',kind:component,steps:[
+    ['Room management','room','The room panel is generated from a fictional owner and local state.'],
+    ['Now playing','music','The player displays a fictional track, with progress and playback controls.'],
+    ['Queue','queue','The queue preview shows what comes next. No audio service is connected.']]},
+  {id:'slime',title:'Visual translation',intro:'Switch between the source artwork and the image rendered by Slime using a prepared translation response.',kind:'Original Slime image renderer · Synthetic input',steps:[
+    ['English input','slime-original','Original illustration made for this showcase.','Synthetic source artwork'],
+    ['Spanish rendering','slime-translated','Slime placed the translated text back into the artwork using a precomputed language response.']]},
+  {id:'aldeano',title:'Aldeano Inteligente',intro:'See how the Spanish-language assistant presents a wiki-linked explanation and feedback controls.',kind:component,steps:[
+    ['Wiki response','aldeano','The response template ran locally with a prepared answer. No language model or live wiki request ran during capture.']]},
+];
+const byId=id=>document.getElementById(id);
+for(const tool of tools){
+  const link=document.createElement('a');
+  link.href='#'+tool.id;
+  link.textContent=tool.title;
+  byId('systems').append(link);
+}
+function showScene(tool,index){
+  const [label,file,caption,kind,extension='webp']=tool.steps[index];
+  const src='../assets/visual/'+file+'.'+extension;
+  byId('scene').src=src;
+  byId('scene').alt=label+'. '+caption;
+  byId('caption').textContent=caption;
+  byId('original').href=src;
+  byId('metadata').textContent=kind||tool.kind;
+  [...byId('controls').children].forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+}
+function showTool(){
+  const tool=tools.find(item=>'#'+item.id===location.hash)||tools[0];
+  [...byId('systems').children].forEach(link=>{
+    if(link.hash==='#'+tool.id) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  });
+  byId('name').textContent=tool.title;
+  byId('intro').textContent=tool.intro;
+  byId('controls').replaceChildren(...tool.steps.map(([label],index)=>{
+    const button=document.createElement('button');
+    button.type='button';
+    button.textContent=label;
+    button.addEventListener('click',()=>showScene(tool,index));
+    return button;
+  }));
+  showScene(tool,0);
+}
+window.addEventListener('hashchange',showTool);
+showTool();
+</script>
+</body>
+</html>

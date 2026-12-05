@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="292" viewBox="0 0 1000 292" role="img" aria-labelledby="title description">
+<title id="title">Four milestones and two membership snapshots</title><desc id="description">The community began around 2019. I took over around 2020, when it had about 58,000 members. I began rebuilding the stack in February 2026. My membership estimate for 5 December 2026 is about 168,000.</desc>
+<rect x="1" y="1" width="998" height="290" rx="12" fill="#14252a" stroke="#536d64" stroke-width="2"/>
+<g font-family="system-ui, sans-serif">
+  <text x="38" y="53" fill="#f4fff8" font-size="28" font-weight="700">Two membership snapshots</text>
+  <text x="38" y="80" fill="#c1d9d0" font-size="17">My approximate counts at the handover and in December 2026.</text>
+  <path d="M40 104H958" stroke="#6f8f83" opacity=".58"/>
+  <g fill="#c9dbd5" font-size="18"><text x="39" y="139">Around 2019</text><text x="271" y="139">Around 2020</text><text x="510" y="139">February 2026</text><text x="752" y="139">5 December 2026</text></g>
+  <g font-size="18" fill="#d0e4dc"><text x="39" y="176">The community begins</text><text x="271" y="238">I take over</text><text x="510" y="176">I begin rebuilding</text><text x="510" y="203">the technology stack</text><text x="752" y="238">Membership snapshot</text></g>
+  <g font-size="46" font-weight="750" fill="#b4f5d6" letter-spacing="-1.5"><text x="270" y="194">≈58,000</text><text x="749" y="194">≈168,000</text></g>
+  <path d="M272 209h62m417 0h180" stroke="#75cba8" stroke-width="5"/>
+  <path d="M40 251H958" stroke="#6f8f83" opacity=".58"/>
+  <text x="38" y="272" fill="#c1d9d0" font-size="15">Bar lengths compare the two reported counts. No intermediate figures were supplied.</text>
+</g></svg>

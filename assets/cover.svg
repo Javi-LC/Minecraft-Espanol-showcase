@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="355" viewBox="0 0 1000 355" role="img" aria-labelledby="title description">
+<title id="title">Minecraft Español in four figures</title>
+<desc id="description">Approximately 168,000 members at the December 2026 snapshot, approximately 189.7% membership growth since around 2020, a team of 25, and a technology rebuild started in February 2026.</desc>
+<defs>
+  <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#698a7f" opacity=".21"/></pattern>
+  <clipPath id="frame"><rect x="1" y="1" width="998" height="353" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#frame)" font-family="system-ui, sans-serif">
+  <rect width="1000" height="355" fill="#101c22"/>
+  <rect x="613" width="387" height="355" fill="#16292c"/>
+  <rect x="613" width="387" height="355" fill="url(#grid)"/>
+  <path d="M613 0v355M43 213h532M318 225v90" stroke="#4d7265"/>
+  <text x="44" y="62" fill="#bdd8cb" font-size="21">Approximate membership · 5 December 2026</text>
+  <text x="41" y="153" fill="#f1fff7" font-size="90" font-weight="760" letter-spacing="-5">168,000</text>
+  <text x="47" y="187" fill="#b4f5d6" font-size="25" font-weight="650">members</text>
+  <text x="315" y="184" fill="#b4f5d6" font-size="37" font-weight="730" letter-spacing="-1">≈189.7%</text>
+  <text x="317" y="205" fill="#cae6db" font-size="18">growth since handover</text>
+  <text x="44" y="280" fill="#f1fff7" font-size="54" font-weight="730" letter-spacing="-2">25</text>
+  <text x="45" y="311" fill="#bdd8cb" font-size="21">team members</text>
+  <text x="343" y="280" fill="#f1fff7" font-size="48" font-weight="730" letter-spacing="-2">Feb 2026</text>
+  <text x="345" y="311" fill="#bdd8cb" font-size="21">technology rebuild begins</text>
+  <path d="M624 235 800 137 1019 258 840 357Z" fill="#24434b"/>
+  <path d="M656 258l145-80 181 100m-294 1 113-62 148 83m-229-3 81-45 116 65m-154 0 39-22 79 42" stroke="#729b9d" opacity=".7" stroke-width="2" fill="none"/>
+  <path d="M641 162l154-85 122 67-154 86z" fill="#99dfb9"/>
+  <path d="M641 162l122 68v48l-122-67z" fill="#3c856a"/>
+  <path d="M763 230l154-86v48l-154 86z" fill="#24604f"/>
+  <path d="M641 162l154-85 122 67-154 86z M692 134l123 68m-72-96 123 67m-180 14 154-85m-109 109 155-85" fill="none" stroke="#c7f7dc" opacity=".65"/>
+  <path d="M708 125V81l43-24 41 23v44l-44 24zM708 81l40 22v45l-40-23z" fill="#67ca9b"/>
+  <path d="M708 81l43-24 41 23-44 23z" fill="#d2ffe3"/>
+  <path d="M748 103l44-23v44l-44 24z" fill="#4aab86"/>
+  <path d="M840 236l90-50 98 54-91 51z" fill="#8bd2ab"/>
+  <path d="M840 236l97 55v48l-97-55z" fill="#33785f"/>
+  <path d="M937 291l91-51v49l-91 50z" fill="#255847"/>
+  <path d="M788 203l26-14 90 49-26 15z" fill="#e1c77e" stroke="#241f17" stroke-width="2"/>
+  <path d="M801 196l90 50m-83-54 90 50m-99-33 27-14m-13 22 26-15m-12 22 26-14m-12 21 25-14m-12 22 26-14m-13 21 26-14" stroke="#6e6039" stroke-width="1.5"/>
+  <circle cx="934" cy="72" r="32" fill="none" stroke="#629181"/>
+  <path d="M934 63v18m-9-9h18m-55 33h14m-7-7v14" stroke="#d2ffe3" stroke-width="1.5"/>
+</g>
+<rect x="1" y="1" width="998" height="353" rx="14" fill="none" stroke="#557568" stroke-width="2"/>
+</svg>
